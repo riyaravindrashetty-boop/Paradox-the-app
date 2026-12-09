@@ -4,10 +4,9 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(() => export default defineConfig(() => {
+export default defineConfig(() => {
   return {
     base: '/Paradox-the-app/',
-  return {
     plugins: [
       react(),
       tailwindcss(),
